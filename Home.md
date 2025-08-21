@@ -4,6 +4,6 @@ Aquí podrás encontrar todas las secciones para poder implementar tu proyecto d
 
 ## Índice de navegación
 
-[Explicación del proyecto](/Proyecto.md)
+[Explicación del proyecto](https://github.com/eelscode/eelscode/wiki/Proyecto)
 
 [Arquitectura](https://github.com/eelscode/eelscode/wiki/Arquitectura)
